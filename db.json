@@ -1,0 +1,75 @@
+{
+  "students": [
+    {
+      "sid": "1",
+      "name": "Rahul Sharma",
+      "age": 20,
+      "course": "Updated Course",
+      "id": "83nDqo6BiIs"
+    },
+    {
+      "sid": "2",
+      "name": "Priya Verma",
+      "age": 21,
+      "course": "Updated Course",
+      "id": "XPF6vKsfDNQ"
+    },
+    {
+      "sid": "3",
+      "name": "Amit Kumar",
+      "age": 22,
+      "course": "Python",
+      "id": "A9Kb4IHBdLc"
+    },
+    {
+      "sid": "4",
+      "name": "Sneha Patel",
+      "age": 19,
+      "course": "NodeJS",
+      "id": "Vdj-iTDl9ic"
+    },
+    {
+      "sid": "5",
+      "name": "Vikram Singh",
+      "age": 23,
+      "course": "Spring Boot",
+      "id": "vEDmbCk_ih0"
+    },
+    {
+      "sid": "6",
+      "name": "Neha Joshi",
+      "age": 20,
+      "course": "Angular",
+      "id": "zM9cDLmfYKA"
+    },
+    {
+      "sid": "7",
+      "name": "Arjun Mehta",
+      "age": 24,
+      "course": "MongoDB",
+      "id": "ivQp_FXA59k"
+    },
+    {
+      "sid": "8",
+      "name": "Kavya Nair",
+      "age": 21,
+      "course": "Data Science",
+      "id": "EYad_CQUv2I"
+    },
+    {
+      "sid": "9",
+      "name": "Rohan Das",
+      "age": 22,
+      "course": "Machine Learning",
+      "id": "FFSlekkRLVo"
+    },
+    {
+      "sid": "10",
+      "name": "aditi dake",
+      "age": "22",
+      "course": "React",
+      "id": "TwHA8X43GKY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
